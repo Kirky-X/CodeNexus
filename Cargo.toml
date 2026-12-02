@@ -242,4 +242,4 @@ inklog = { version = "0.3", default-features = false }
 unic-langid = { version = "0.9", default-features = false }
 limiteron = { version = "0.3", default-features = false, features = ["retry"] }
 sys-locale = { version = "0.3", default-features = false }
-lbug = { version = "0.22", default-features = false }
+lbug = { version = "0.23", default-features = false }
