@@ -53,7 +53,7 @@ jobs:
         # 做 impostor-commit 审计时以 "Resource not accessible by integration"
         # 整步失败（run 41363569435 实证，补 GH_TOKEN 后仍复现），v0.8.0 起同
         # workflow 在 garrison 稳定通过。
-        uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
         env:
           # impostor-commit 审计需要 GitHub API 校验 SHA 归属；缺 token 时
           # 上游报 "fast path impostor check failed ... request error" 后整步
